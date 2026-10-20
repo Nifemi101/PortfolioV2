@@ -3,6 +3,8 @@ import { Roboto } from "next/font/google";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 import SmoothScroll from "@/app/components/SmoothScroll";
+import Navbar from "@/app/components/Navbar";
+import Footer from "@/app/components/footer";
 
 const roboto = Roboto({
   subsets: ["latin"],
@@ -24,7 +26,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={roboto.variable}>
       <body className="antialiased">
-        <SmoothScroll>{children}</SmoothScroll>
+        <SmoothScroll>
+          <Navbar />
+          {children}
+        </SmoothScroll>
+        <Footer />
       </body>
     </html>
   );

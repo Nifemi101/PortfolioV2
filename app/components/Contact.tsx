@@ -41,7 +41,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="w-full bg-white px-6 py-24 md:px-12 md:py-40"
+     className="w-full bg-white px-6 pt-10 pb-12 md:px-12 md:pt-16 md:pb-16"
     >
       <div className="mx-auto max-w-2xl text-center">
         <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
