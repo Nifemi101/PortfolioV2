@@ -41,14 +41,14 @@ export default function Contact() {
   return (
     <section
       id="contact"
-     className="w-full bg-white px-6 pt-10 pb-12 md:px-12 md:pt-16 md:pb-16"
+     className="w-full bg-white px-6 pt-10 pb-4 md:px-12 md:pt-16 md:pb-4"
     >
       <div className="mx-auto max-w-2xl text-center">
         <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
           Get in touch
         </h2>
 
-        <p className="mt-6 text-base leading-relaxed text-foreground/60 md:text-lg">
+        <p className="mt-6 hidden text-base leading-relaxed text-foreground/60 md:block md:text-lg">
           I&apos;m always interested in new opportunities, collaborations and
           conversations with like-minded people. Send me a message about your
           project or idea and I&apos;ll get back to you.

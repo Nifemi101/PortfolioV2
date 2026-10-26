@@ -36,7 +36,7 @@ export default function About() {
     <section
       id="about"
       ref={sectionRef}
-      className="w-full bg-white px-6 py-24 md:px-12 md:py-40"
+     className="w-full bg-white px-6 pt-8 pb-24 md:px-12 md:pt-16 md:pb-40"
     >
       <div className="mx-auto grid max-w-360 gap-10 md:grid-cols-[1fr_2fr] md:gap-16">
         <h2 className="about-fade invisible text-[clamp(3rem,8vw,7rem)] font-black uppercase leading-none tracking-tight">

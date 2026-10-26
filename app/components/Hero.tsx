@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="relative h-svh min-h-150 w-full overflow-hidden [container-type:size]">
+    <section className="relative w-full overflow-hidden lg:h-svh lg:min-h-150 lg:[container-type:size]">
       <Image
         src="/ribbon.png"
         alt=""
@@ -10,11 +10,11 @@ export default function Hero() {
         height={1080}
         priority
         sizes="100vw"
-        className="absolute -top-[8%] right-[4%] h-auto w-[min(152cqh,100cqw)] max-w-none"
+        className="absolute -top-[8%] right-[4%] hidden h-auto w-[min(152cqh,240cqw)] max-w-none lg:block"
       />
 
-      <div className="relative z-10 flex h-full flex-col justify-end px-6 pb-8 md:px-12 md:pb-10">
-        <div className="flex flex-col items-start gap-4 md:flex-row md:items-end md:justify-between">
+      <div className="relative z-10 flex flex-col px-6 pt-24 pb-6 md:px-12 lg:h-full lg:justify-end lg:pt-0 lg:pb-10">
+        <div className="flex flex-col items-start gap-4 lg:flex-row lg:items-end lg:justify-between">
           <h1 className="text-[clamp(4.5rem,14vw,15rem)] font-extrabold uppercase leading-[0.85] tracking-tight">
             <span className="block">Dev</span>
             <span className="block">Nifemi</span>
