@@ -3,7 +3,7 @@ import Link from "next/link";
 const links = [
   { label: "Projects", href: "/projects", external: false },
   { label: "GitHub", href: "https://github.com/Nifemi101", external: true },
-  { label: "Resume", href: "/resume.pdf", external: true },
+  { label: "Resume", href: "/Adekogbe-Gideon-Resume.pdf", external: true },
 ];
 
 const linkClass = "transition-opacity hover:opacity-50";
