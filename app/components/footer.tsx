@@ -22,7 +22,7 @@ const socials = [
   },
   {
     label: "Email",
-    href: "mailto:adekogbegideon06@gmail.com",
+    href: "mailto:adekogbegideon6@gmail.com",
     icon: "ri:mail-line",
   },
 ];

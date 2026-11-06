@@ -2,8 +2,8 @@
 
 import { Resend } from "resend";
 
-// Must be the email your Resend account was created with
-const TO_EMAIL = "adekogbe08@gmail.com";
+// Where contact messages are delivered. Any inbox works now that the domain is verified.
+const TO_EMAIL = "adekogbegideon6@gmail.com";
 
 export type ContactState = {
   status: "idle" | "success" | "error";
@@ -38,7 +38,7 @@ export async function sendMessage(
   const resend = new Resend(process.env.RESEND_API_KEY);
 
   const { error } = await resend.emails.send({
-    from: "Portfolio <onboarding@resend.dev>",
+    from: "Portfolio <contact@devnifemi.cv>",
     to: [TO_EMAIL],
     replyTo: email,
     subject: `New message from ${name}`,
