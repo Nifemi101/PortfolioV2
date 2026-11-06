@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 import SmoothScroll from "@/app/components/SmoothScroll";
@@ -31,6 +32,7 @@ export default function RootLayout({
           {children}
         </SmoothScroll>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
